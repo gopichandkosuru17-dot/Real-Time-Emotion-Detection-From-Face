@@ -285,11 +285,7 @@ This project is open source and available under the MIT License.
 
 ---
 
-## 📧 Contact
 
-For questions, issues, or contributions, please open an issue on GitHub.
-
----
 
 <div align="center">
 
