@@ -293,8 +293,5 @@ For questions, issues, or contributions, please open an issue on GitHub.
 
 <div align="center">
 
-**Built with ❤️ for portfolio showcase**
-
-⭐ Star this repo if you find it useful!
 
 </div>
