@@ -2,13 +2,9 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.13+-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 **A premium, industry-grade real-time emotion detection system with stunning visual interface**
 
-[Features](#-features) • [Quick Start](#-quick-start) • [Installation](#-installation) • [Usage](#-usage) • [Demo](#-demo)
 
 </div>
 
